@@ -1,0 +1,17 @@
+name: i18n_collector_demo
+description: Collect & serve i18n strings from files or assets with auto key generation.
+version: 0.1.0
+publish_to: "none"
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.1.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/i18n/ # for production (assets mode)
